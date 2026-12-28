@@ -36,9 +36,9 @@ I'm interested in internships and entry-level opportunities where I can apply my
 
 ## Education
 
-Southern New Hampshire University  
-Bachelor of Science in Computer Science - In Progress
-
+Southern New Hampshire University
+- Bachelor of Science in Computer Science - In Progress
+- Associate of Science in Computer Science - In Progress
 ---
 
 Always learning, building, and improving.
